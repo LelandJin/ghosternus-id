@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "handle": "demo",
+  "displayName": "Ghosternus ID Demo",
+  "updatedAt": "2026-08-10T00:00:00Z",
+  "devices": [
+    {
+      "id": "demo-mac",
+      "name": "Demo Mac",
+      "publicKey": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAbsvqvBUo0Q7291o+T9z3w9jpArpFVWe6Y/2keZLHKE ghosternus-id-demo-device",
+      "fingerprint": "SHA256:H4b7uZqgOym/V9CrHOGZBfGXYqc55rkxBToJUs1lESw",
+      "createdAt": "2026-08-10T00:00:00Z",
+      "revokedAt": null
+    },
+    {
+      "id": "retired-demo-mac",
+      "name": "Retired Demo Mac",
+      "publicKey": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEBH59E7VyyX0TlvOYI9jTcV1z3CftwtOOjs/ntyJnG7 ghosternus-id-revoked-demo-device",
+      "fingerprint": "SHA256:y/VxXQGz+lKYYUer6zlm5UnUfUrtKwNLf0Vmy/O6B/8",
+      "createdAt": "2026-08-09T00:00:00Z",
+      "revokedAt": "2026-08-10T00:00:00Z"
+    }
+  ]
+}
