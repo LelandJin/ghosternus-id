@@ -1,5 +1,7 @@
 # Ghosternus ID
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 Ghosternus ID is an experimental, read-only directory of signed SSH public-key profiles. It gives Ghosternus a stable URL for discovering a user's active device keys while keeping every private key on the device that created it.
 
 The first published profile is deliberately non-operational: the demo private keys were destroyed after the fixture was signed, so they cannot authenticate to any server.
@@ -68,3 +70,7 @@ The build writes a disposable static site to `dist/`. GitHub Actions repeats the
 ## Security reports
 
 Do not disclose private keys, tokens, or exploitable details in a public issue. Use this repository's private vulnerability reporting form instead.
+
+## License
+
+Released under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) (`LicenseRef-MITNC-1.0`).
